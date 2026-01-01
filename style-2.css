@@ -1,0 +1,133 @@
+body {
+    background-color: black !important;
+    max-height: 200px;
+}
+
+header {
+    padding: 10px;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin-left: 18px;
+    margin-top: 30px;
+    font-size: 20px;
+    color: white;
+    font-weight: 800;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header h1 b {
+  color: magenta;
+}
+
+.project-item {
+  border: 3px solid magenta;
+  margin: 90px 500px;
+  border-radius: 5px;
+  background-color: hsl(0, 0%, 8%);
+  box-shadow: 0 0 30px magenta;
+  padding: 2rem 0;
+  width: 45%;
+  height: 95%;
+}
+
+.project-content {
+    padding: 2rem 0;
+    margin: 3vh auto;
+    background-color: black;
+    text-align: center;
+    height: 77vh;
+    animation: fadeInDown 3s;
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.project-content h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.project-content h1 b {
+    color: magenta;
+}
+
+.project-content p {
+    font-size: 18px;
+    text-align: justify;
+    font-family: sans-serif;
+    color: white;
+    margin: 50px 80px;
+    margin-top: 25px;
+}
+
+.project-content p b {
+    color: magenta;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    max-height: none;          /* WAJIB dihapus */
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+  header {
+    padding: 12px 16px;
+  }
+
+  header h1 {
+    font-size: 18px;
+  }
+
+  /* PROJECT ITEM (CARD) */
+  .project-item {
+    width: 100%;
+    margin: 40px 0;
+    padding: 1.5rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 18px magenta;
+  }
+
+  /* PROJECT CONTENT */
+  .project-content {
+    height: auto;
+    padding: 1.5rem 1rem;
+    margin: 0 auto;
+    text-align: center;
+    animation: fadeInDown 1.5s;
+  }
+
+  .project-content h1 {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  .project-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    margin-top: 10px;
+    text-align: left;          /* lebih profesional */
+  }
+}
